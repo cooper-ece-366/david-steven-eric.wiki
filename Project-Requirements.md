@@ -37,22 +37,22 @@ _in no particular order_
 
 
 # Functional Requirements
-* Requirement from (UR-1): All cars that are available in that specific store should be listed 
-* Requirement from (UR-2): Landing page for users to sign in or register
-* Requirement from (UR-3): Page for specific car should have a “like / follow” feature
+* (FR-1) Requirement from (UR-1): All cars that are available in that specific store should be listed 
+* (FR-2) Requirement from (UR-2): Landing page for users to sign in or register
+* (FR-3) Requirement from (UR-3): Page for specific car should have a “like / follow” feature
 ** Assumption: User is logged in
-* Requirement from (UR-4): API calls to Vehicle model
-* Requirement from (UR-5): A button on a vehicle page to send a message
-* Requirement from (UR-5): The message should automatically note which vehicle the user is querying for (e.g. a small note on the top of the message box) 
-* Requirement from (UR-6): A button located on a base template for all pages (e.g. a navbar that appears on every page) for message notifications
-* Requirement from (UR-7): The user can specify which filter they would like to apply
+* (FR-4) Requirement from (UR-4): API calls to Vehicle model
+* (FR-5) Requirement from (UR-5): A button on a vehicle page to send a message
+* (FR-6) Requirement from (UR-5): The message should automatically note which vehicle the user is querying for (e.g. a small note on the top of the message box) 
+* (FR-7) Requirement from (UR-6): A button located on a base template for all pages (e.g. a navbar that appears on every page) for message notifications
+* (FR-8) Requirement from (UR-7): The user can specify which filter they would like to apply
 ** Assumption: Default is by some metric (date posted) 
-* Requirement from (UR-8): The user can access a settings page for their account
-* Requirement from (UR-9): Employee accounts can access a "add vehicle" button which brings up a page with text boxes to enter in vehicle info. Can also enter in VIN and application will auto fill info.
-* Requirement from (UR-10): Vehicle pages viewed by employee account have a line displaying profit from selling vehicle
-* Requirement from (UR-11): Vehicle page contains a short text line showing the date vehicle was obtained by dealer
-* Requirement from (UR-12): Landing page to register new employee account
-* Requirement from (UR-13): Button for employee account that brings up list to which vehicles can be added
+* (FR-9) Requirement from (UR-8): The user can access a settings page for their account
+* (FR-10) Requirement from (UR-9): Employee accounts can access a "add vehicle" button which brings up a page with text boxes to enter in vehicle info. Can also enter in VIN and application will auto fill info.
+* (FR-11) Requirement from (UR-10): Vehicle pages viewed by employee account have a line displaying profit from selling vehicle
+* (FR-12) Requirement from (UR-11): Vehicle page contains a short text line showing the date vehicle was obtained by dealer
+* (FR-13) Requirement from (UR-12): Landing page to register new employee account
+* (FR-14) Requirement from (UR-13): Button for employee account that brings up list to which vehicles can be added
 
 
 
