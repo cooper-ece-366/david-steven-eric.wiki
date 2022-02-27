@@ -62,7 +62,7 @@ _in no particular order_
 * (UC-1): From FR-2, the user will go to the address https://CooperCars.com, choose sign-up to create their account and register.
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.
 ** Link to definition page
-* (UC-2): From FR-1, the user will be presented with available vehicles at the dealer.
+* (UC-2): From FR-1, the user will be presented with available vehicles at the dealer, particularly those that may fit their needs.
 * (UC-3): From FR-3, the user will be able to maintain a list of vehicles they are interested in
 * (UC-4): From FR-5 to FR-7, the user can access a chat to inquire about specific vehicles and chat with the dealer
 * (UC-5): From FR-8, the user is able to narrow their browsing results by choosing one or more filters to apply
@@ -71,29 +71,22 @@ _in no particular order_
 * (UC-8): From FR-11, the employees will be presented with the profit the dealer will gain for each vehicle.
 * (UC-9): From FR-12, the employees will be presented with the date the vehicle was added to the inventory.
 * (UC-10): From FR-13, the employee accounts can register new employees of the dealer.
-
+* (UC-11): From FR-4, the user or employee will be able view all available information about a particular vehicle (accident history, recall history, etc.)
 
 
 # User Stories <AGILE BACKLOG> <br>
 * (US-1): From UC-1, purchase the domain name
 * (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?)
-* (US-3): From UC-?, implement a CSV source or an API for vehicle specification information.
-* (US-4): From UC-?, scrap information on vehicle history from online sources.
-* (US-5): From UC-?, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
-* (US-6): From UC-?, build a filtering tool by vehicle features.
-* (US-7): From ?, implement dashboard GUI, css packages.
-* (US-8): From UC-?, use the Google Sign-in API and set up front end routing capabilities for the login process.
-* (US-9): 
-* (US-10):
-* (US-11):
-* (US-12):
-* (US-13):
-* (US-14):
-* (US-15):
-* (US-16):
-* (US-17):
-* (US-18):
-* (US-19):
+* (US-3): From UC-7, implement a CSV source or an API for vehicle specification information.
+* (US-4): From UC-11, scrap information on vehicle history from online sources.
+* (US-5): From UC-2, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
+* (US-6): From UC-5, build a filtering tool by vehicle features.
+* (US-7): From UC-6, implement dashboard GUI, css packages.
+* (US-8): From UC-3, implement a database that stores vehicles and info pertaining to each one
+* (US-9): From UC-4, implement a chat system between customer and employee accounts.
+* (US-10): From UC-8, add a “profit” data field to the vehicle model
+* (US-11): From UC-9, add a “date added” data field to the vehicle model
+
 
 
 Convert each User Story above [here](https://github.com/cooper-ece-366/exempli-gratia/wiki/User-Stories-Template)
