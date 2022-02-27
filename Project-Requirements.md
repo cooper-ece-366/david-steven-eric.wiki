@@ -59,14 +59,24 @@ _in no particular order_
 # Non-Functional Requirements
 
 # Use Cases
-* (UC-1): From FR-1, the user will go to the address https://CooperCars.com, choose sign-up to create their account and register.
+* (UC-1): From FR-2, the user will go to the address https://CooperCars.com, choose sign-up to create their account and register.
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.
 ** Link to definition page
+* (UC-2): From FR-1, the user will be presented with available vehicles at the dealer.
+* (UC-3): From FR-3, the user will be able to maintain a list of vehicles they are interested in
+* (UC-4): From FR-5 to FR-7, the user can access a chat to inquire about specific vehicles and chat with the dealer
+* (UC-5): From FR-8, the user is able to narrow their browsing results by choosing one or more filters to apply
+* (UC-6): From FR-9, the user will be able to edit their personal profile information
+* (UC-7): From FR-10 and FR-14, the employees can enter in a vehicle’s info or get it automatically through a VIN number to add the vehicle to the inventory.
+* (UC-8): From FR-11, the employees will be presented with the profit the dealer will gain for each vehicle.
+* (UC-9): From FR-12, the employees will be presented with the date the vehicle was added to the inventory.
+* (UC-10): From FR-13, the employee accounts can register new employees of the dealer.
+
 
 
 # User Stories <AGILE BACKLOG> <br>
-* (US-1): From UC-?, purchase the domain name
-* (US-2): From UC-?, configure domain name into the cloud provider of choice (See UC-?)
+* (US-1): From UC-1, purchase the domain name
+* (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?)
 * (US-3): From UC-?, implement a CSV source or an API for vehicle specification information.
 * (US-4): From UC-?, scrap information on vehicle history from online sources.
 * (US-5): From UC-?, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
