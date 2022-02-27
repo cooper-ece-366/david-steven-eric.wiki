@@ -1,0 +1,89 @@
+[< back to wiki top <](https://github.com/cooper-ece-366/david-steven-eric/wiki)
+# Business Outcomes
+## User Requirements
+
+[[/images/Project_Borsa-General_Use_Case_Diagram.drawio.png|Borsa General Use Case Diagram]]
+[[/images/Project_Borsa_Use_Case_Drill-Down_2.drawio.png|Borsa General Use Case Diagram - Drill Down 2]]
+
+_in no particular order_
+
+* (UR-1) The user can view all the cars available from a “View all models” page
+* (UR-2) The user can sign into their account, or register if they do not have an account
+* (UR-3) The user will be able to save vehicles they are interested in
+* (UR-4) The user will be able to view specific information regarding each car in the dealer’s lot that is available (advanced safety features, miles driven, vehicle history reports, etc)
+* (UR-5) The user will be able to send the dealer a message regarding a specific car
+* (UR-6) The user will be able to view all messages from the dealer to them
+* (UR-7) The user will be able to filter for specific cars (price range, color, brand, new/used)
+* (UR-8) The user will be able to modify user information from an accounts page
+* (UR-9) The dealer will scan/enter a VIN number into the application which will auto-fill information about the vehicle. 
+* (UR-10) The dealer can change and add information about the vehicles in the database.
+* (UR-10) The application will calculate the net profit of a certain vehicle.
+* (UR-11) The application will calculate the amount of time a vehicle has been sitting in inventory. 
+* (UR-12) Employees of the dealer can sign into their account, or register a new employee if they do not have an account. 
+* (UR-13) The dealer can create custom lists of vehicles based on their recommendations and supply
+* (UR-14) The application will recommend similar vehicles based on a user’s browsing history.
+
+
+## System Requirements
+* (SR-1) The user will use the app via a web or mobile browser
+* (SR-2) Database service that holds user information (mySQL and/or noSQL)
+
+
+
+
+# User Profiles (Role)
+* The consumer (general public)
+* Employees of the car dealer
+
+
+# Functional Requirements
+* Requirement from (UR-1): All cars that are available in that specific store should be listed 
+* Requirement from (UR-2): Landing page for users to sign in or register
+* Requirement from (UR-3): Page for specific car should have a “like / follow” feature
+** Assumption: User is logged in
+* Requirement from (UR-4): API calls to Vehicle model
+* Requirement from (UR-5): A button on a vehicle page to send a message
+* Requirement from (UR-5): The message should automatically note which vehicle the user is querying for (e.g. a small note on the top of the message box) 
+* Requirement from (UR-6): A button located on a base template for all pages (e.g. a navbar that appears on every page) for message notifications
+* Requirement from (UR-7): The user can specify which filter they would like to apply
+** Assumption: Default is by some metric (date posted) 
+* Requirement from (UR-8): The user can access a settings page for their account
+* Requirement from (UR-9): Employee accounts can access a "add vehicle" button which brings up a page with text boxes to enter in vehicle info. Can also enter in VIN and application will auto fill info.
+* Requirement from (UR-10): Vehicle pages viewed by employee account have a line displaying profit from selling vehicle
+* Requirement from (UR-11): Vehicle page contains a short text line showing the date vehicle was obtained by dealer
+* Requirement from (UR-12): Landing page to register new employee account
+* Requirement from (UR-13): Button for employee account that brings up list to which vehicles can be added
+
+
+
+# Non-Functional Requirements
+
+# Use Cases
+* (UC-1): From FR-1, the user will go to the address https://CooperCars.com, choose sign-up to create their account and register.
+** Assumption(s): The domain name is selected, owned, and configured for this app's use.
+** Link to definition page
+
+
+# User Stories <AGILE BACKLOG> <br>
+* (US-1): From UC-?, purchase the domain name
+* (US-2): From UC-?, configure domain name into the cloud provider of choice (See UC-?)
+* (US-3): From UC-?, implement a CSV source or an API for vehicle specification information.
+* (US-4): From UC-?, scrap information on vehicle history from online sources.
+* (US-5): From UC-?, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
+* (US-6): From UC-?, build a filtering tool by vehicle features.
+* (US-7): From ?, implement dashboard GUI, css packages.
+* (US-8): From UC-?, use the Google Sign-in API and set up front end routing capabilities for the login process.
+* (US-9): 
+* (US-10):
+* (US-11):
+* (US-12):
+* (US-13):
+* (US-14):
+* (US-15):
+* (US-16):
+* (US-17):
+* (US-18):
+* (US-19):
+
+
+Convert each User Story above [here](https://github.com/cooper-ece-366/exempli-gratia/wiki/User-Stories-Template)
