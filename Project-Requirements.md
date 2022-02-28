@@ -2,8 +2,9 @@
 # Business Outcomes
 ## User Requirements
 
-[[/images/Project_Borsa-General_Use_Case_Diagram.drawio.png|Borsa General Use Case Diagram]]
-[[/images/Project_Borsa_Use_Case_Drill-Down_2.drawio.png|Borsa General Use Case Diagram - Drill Down 2]]
+![image](https://user-images.githubusercontent.com/35153739/155907157-ad1fb209-2b0d-4bf9-97ad-8534a7ce8828.png)
+![image](https://user-images.githubusercontent.com/35153739/155907166-fb4bba93-c9cc-4dac-bfa3-2fb4f8d283f4.png)
+
 
 _in no particular order_
 
