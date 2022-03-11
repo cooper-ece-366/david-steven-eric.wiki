@@ -87,6 +87,7 @@ _in no particular order_
 * (US-9): From UC-4, implement a chat system between customer and employee accounts.
 * (US-10): From UC-8, add a “profit” data field to the vehicle model
 * (US-11): From UC-9, add a “date added” data field to the vehicle model
+* (US-12): From UC-10, write a proof of concept Java application that accepts a VIN number, pulls data from an online source, and adds vehicles specifications into a database (CSV for now). 
 
 
 
