@@ -79,16 +79,18 @@ _in no particular order_
 ## TODO: rewrite all of these to align with user stories from board.
 * ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)): Create Proof-of-Concept Java back-end application.
 * ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Create navigation bar to switch through different tabs.
-* (US-3): From UC-7, implement a CSV source or an API for vehicle specification information.
-* (US-4): From UC-11, scrap information on vehicle history from online sources.
-* (US-5): From UC-2, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
-* (US-6): From UC-5, build a filtering tool by vehicle features.
-* (US-7): From UC-6, implement dashboard GUI, css packages.
-* (US-8): From UC-3, implement a database that stores vehicles and info pertaining to each one
-* (US-9): From UC-4, implement a chat system between customer and employee accounts.
-* (US-10): From UC-8, add a “profit” data field to the vehicle model
-* (US-11): From UC-9, add a “date added” data field to the vehicle model
-* (US-12): From UC-10, write a proof of concept Java application that accepts a VIN number, pulls data from an online source, and adds vehicles specifications into a database (CSV for now). 
+
+
+* (US-?): From UC-7, implement a CSV source or an API for vehicle specification information.
+* (US-?): From UC-11, scrap information on vehicle history from online sources.
+* (US-?): From UC-2, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
+* (US-?): From UC-5, build a filtering tool by vehicle features.
+* (US-?): From UC-6, implement dashboard GUI, css packages.
+* (US-?): From UC-3, implement a database that stores vehicles and info pertaining to each one
+* (US-?): From UC-4, implement a chat system between customer and employee accounts.
+* (US-?): From UC-8, add a “profit” data field to the vehicle model
+* (US-?): From UC-9, add a “date added” data field to the vehicle model
+* (US-?): From UC-10, write a proof of concept Java application that accepts a VIN number, pulls data from an online source, and adds vehicles specifications into a database (CSV for now). 
 
 
 
