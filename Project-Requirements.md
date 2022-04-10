@@ -75,7 +75,8 @@ _in no particular order_
 * (UC-11): From FR-4, the user or employee will be able view all available information about a particular vehicle (accident history, recall history, etc.)
 
 
-# User Stories <AGILE BACKLOG> <br>
+# User Stories <AGILE BACKLOG> <be>
+## TODO: rewrite all of these to align with user stories from board.
 * ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)): Create Proof-of-Concept Java back-end application.
 * ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Create navigation bar to switch through different tabs.
 * (US-3): From UC-7, implement a CSV source or an API for vehicle specification information.
