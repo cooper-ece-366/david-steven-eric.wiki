@@ -73,9 +73,7 @@ _in no particular order_
 ## TODO: rewrite all of these to align with user stories from board.
 * ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)): Create Proof-of-Concept Java back-end application.
 * ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Create navigation bar to switch through different tabs.
-<be>
----------------below: these are OLD!!!!! redo this--------------------
-<be>
+<br><br>---------------below: these are OLD!!!!! redo this--------------------
 * (US-?): From UC-7, implement a CSV source or an API for vehicle specification information.
 * (US-?): From UC-11, scrap information on vehicle history from online sources.
 * (US-?): From UC-2, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
