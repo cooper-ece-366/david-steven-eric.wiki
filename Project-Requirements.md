@@ -76,8 +76,8 @@ _in no particular order_
 
 
 # User Stories <AGILE BACKLOG> <br>
-* (US-1): From UC-1, purchase the domain name
-* (US-2): From UC-1, configure domain name into the cloud provider of choice (See UC-?)
+* ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)): Create Proof-of-Concept Java back-end application.
+* ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Create navigation bar to switch through different tabs.
 * (US-3): From UC-7, implement a CSV source or an API for vehicle specification information.
 * (US-4): From UC-11, scrap information on vehicle history from online sources.
 * (US-5): From UC-2, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
