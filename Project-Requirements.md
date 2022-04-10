@@ -91,4 +91,4 @@ _in no particular order_
 
 
 
-Convert each User Story above [here](https://github.com/cooper-ece-366/exempli-gratia/wiki/User-Stories-Template)
+Convert each User Story above [here](github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)
