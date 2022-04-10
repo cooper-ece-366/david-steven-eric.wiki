@@ -12,6 +12,11 @@ As an engineer, I want a foundation of the backend of the application. I will cr
 As a general user, I want to create a navigation bar on the top of the site so that a user can easily navigate through multiple pages of the site as well as view the logo. I will create this navigation bar and connect it with routing to link to different pages of the site.
 ### Status: Completed.
 
+## US-5
+### Assigned: Steven
+As a general user, I want to be able to sign up new accounts and login to the application to access the application. I will create a login/sign up page and connect this to the RDS database to be able to store user information when they sign up an account and log them in when they enter the correct credentials.
+### Status: In-Progress, sign-up working.
+
 ## US-6
 ### Assigned: Steven
 As a general user and engineer, I want to implement an Amazon RDS database to be able to store user login information as well as store car vehicle inventory information. I will implement and connect an RDS AWS database stored on the cloud so that the database can be accessed remotely by all users of the application.
