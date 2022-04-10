@@ -30,12 +30,9 @@ _in no particular order_
 * (SR-2) Database service that holds user information (mySQL and/or noSQL)
 
 
-
-
 # User Profiles (Role)
 * The consumer (general public)
 * Employees of the car dealer
-
 
 # Functional Requirements
 * (FR-1) Requirement from (UR-1): All cars that are available in that specific store should be listed 
@@ -56,9 +53,7 @@ _in no particular order_
 * (FR-14) Requirement from (UR-13): Button for employee account that brings up list to which vehicles can be added
 
 
-
 # Non-Functional Requirements
-
 # Use Cases
 * (UC-1): From FR-2, the user will go to the address https://CooperCars.com, choose sign-up to create their account and register.
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.
@@ -74,14 +69,13 @@ _in no particular order_
 * (UC-10): From FR-13, the employee accounts can register new employees of the dealer.
 * (UC-11): From FR-4, the user or employee will be able view all available information about a particular vehicle (accident history, recall history, etc.)
 
-
 # User Stories <AGILE BACKLOG> <be>
 ## TODO: rewrite all of these to align with user stories from board.
 * ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)): Create Proof-of-Concept Java back-end application.
 * ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Create navigation bar to switch through different tabs.
-<br>
+<be>
 ---------------below: these are OLD!!!!! redo this--------------------
-<br>
+<be>
 * (US-?): From UC-7, implement a CSV source or an API for vehicle specification information.
 * (US-?): From UC-11, scrap information on vehicle history from online sources.
 * (US-?): From UC-2, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
@@ -91,5 +85,5 @@ _in no particular order_
 * (US-?): From UC-4, implement a chat system between customer and employee accounts.
 * (US-?): From UC-8, add a “profit” data field to the vehicle model
 * (US-?): From UC-9, add a “date added” data field to the vehicle model
-* (US-?): From UC-10, write a proof of concept Java application that accepts a VIN number, pulls data from an online source, and adds vehicles specifications into a database (CSV for now). 
+
 Convert each User Story above [here](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)
