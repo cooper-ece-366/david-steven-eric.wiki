@@ -16,3 +16,14 @@ As a general user, I want to create a navigation bar on the top of the site so t
 ### Assigned: Steven
 As a general user and engineer, I want to implement an Amazon RDS database to be able to store user login information as well as store car vehicle inventory information. I will implement and connect an RDS AWS database stored on the cloud so that the database can be accessed remotely by all users of the application.
 ### Status: Completed.
+
+## US-7
+### Assigned: David
+As a general user, I want to be able to sort and filter through the vehicles in inventory to get exact vehicle results based on certain specifications a user is interested in.  I will be using React to sort components from all of the items in inventory from the database API.
+### Status: In Progress, search by name working.
+
+## US-8, US-10
+### Assigned: Eric
+As a general user, I want to connect the proof-of-concept Java application to the front end so that users can easily enter a VIN and price information through a React page and consequently view the vehicles added to inventory in another React page. I will write custom API’s to connect the back-end to the front-end and use said APIs to pass information back and forth.
+I also want to transition from a CSV database to a SQL-based database.
+### Status: Completed
