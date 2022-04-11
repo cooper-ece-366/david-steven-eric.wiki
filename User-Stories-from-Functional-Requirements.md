@@ -38,7 +38,7 @@ I also want to transition from a CSV database to a SQL-based database.
 As a general user, I want to be able to sign up new accounts and login to the application to access the application. I will create a login/sign up page and connect this to the RDS database to be able to store user information when they sign up an account and log them in when they enter the correct credentials.
 ### Status: In-Progress, sign-up working.
 
-## US-12
+## US-11
 ### Assigned: David
 As a general user, add vehicles through an Excel file containing several VINs. I will use an API to read the VINs recorded in a speadsheet and add all the vehicles to the inventory,
 ### Status: Started
