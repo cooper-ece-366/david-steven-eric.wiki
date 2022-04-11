@@ -32,3 +32,13 @@ As a general user, I want to be able to sort and filter through the vehicles in 
 As a general user, I want to connect the proof-of-concept Java application to the front end so that users can easily enter a VIN and price information through a React page and consequently view the vehicles added to inventory in another React page. I will write custom API’s to connect the back-end to the front-end and use said APIs to pass information back and forth.
 I also want to transition from a CSV database to a SQL-based database.
 ### Status: Completed
+
+## US-9
+### Assigned: Steven
+As a general user, I want to be able to sign up new accounts and login to the application to access the application. I will create a login/sign up page and connect this to the RDS database to be able to store user information when they sign up an account and log them in when they enter the correct credentials.
+### Status: In-Progress, sign-up working.
+
+## US-12
+### Assigned: David
+As a general user, add vehicles through an Excel file containing several VINs. I will use an API to read the VINs recorded in a speadsheet and add all the vehicles to the inventory,
+### Status: Started
