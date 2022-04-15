@@ -42,3 +42,8 @@ As a general user, I want to be able to sign up new accounts and login to the ap
 ### Assigned: David
 As a general user, add vehicles through an Excel file containing several VINs. I will use an API to read the VINs recorded in a speadsheet and add all the vehicles to the inventory,
 ### Status: Started
+
+## US-12
+### Assigned: Eric
+As a dealership, I want to be able to remove vehicles from the database, both individually and as a batch with a spreadsheet.
+### Status: Remove single vehicle done. Working on batch remove. 
