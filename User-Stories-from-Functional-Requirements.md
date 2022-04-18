@@ -45,5 +45,5 @@ As a general user, add vehicles through an Excel file containing several VINs. I
 
 ## US-12
 ### Assigned: Eric
-As a dealership, I want to be able to remove vehicles from the database, both individually and as a batch with a spreadsheet.
+As a dealership, I want to be able to remove vehicles from the database, both individually and as a batch with a spreadsheet. This is to mark vehicles that were sold or are no longer in inventory. I will use JPA's database tools to find the item by VIN and remove it from the database.
 ### Status: Remove single vehicle done. Working on batch remove. 
