@@ -58,3 +58,18 @@ As a general user, I want to be able to get a detailed view of each vehicle in i
 ### Assigned: Steven
 As a general user, I want to be able to sign up new accounts and login to the application to access the application. I will create a login/sign up page and connect this to the RDS database to be able to store user information when they sign up an account and log them in when they enter the correct credentials.
 ### Status: Completed
+
+## US-16
+### Assigned: David
+As a general user, I want to be able to sort and filter through the vehicles in inventory to get exact vehicle results based on certain specifications a user is interested in.  I will be using React to sort components from all of the items in inventory from the database API.
+### Status: Search by make and year working.
+
+## SDE-merged-US-16
+### Assigned: Eric
+As a general user, I want to be able to remove vehicles from inventory as well as change the status of a vehicle in inventory. I will create a new attribute for a Vehicle object called 'Status' to allow the user to mark if the vehicle is for sale, sold, or in transit. I will also implement a tool to delete vehicle from the database with a VIN number OR do a batch delete if a vehicle is marked as sold.
+### Status: Works but want to fix UI
+
+## US-17
+### Assigned: Steven
+As a general user, I want to secure the current API endpoints by implementing that component with the login. I will make it so that only logged in admin users can access API endpoints to view, add, remove vehicles.
+### Status: In-Progress
