@@ -1,9 +1,10 @@
 [< back to wiki top <](https://github.com/cooper-ece-366/david-steven-eric/wiki)
 # Business Outcomes
 ## User Requirements
+### Overall Architecture 
+![image](https://user-images.githubusercontent.com/35153739/167948637-0c2ecddb-8ff9-497e-9a8b-5f8a2b350bda.png)
+![image](https://user-images.githubusercontent.com/35153739/167948759-981ae0ef-2a54-44c0-a343-94ed08964e0f.png)
 
-![image](https://user-images.githubusercontent.com/35153739/155907157-ad1fb209-2b0d-4bf9-97ad-8534a7ce8828.png)
-![image](https://user-images.githubusercontent.com/35153739/155907166-fb4bba93-c9cc-4dac-bfa3-2fb4f8d283f4.png)
 
 
 _in no particular order_
