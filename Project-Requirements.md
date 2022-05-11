@@ -28,7 +28,7 @@ _in no particular order_
 
 ## System Requirements
 * (SR-1) The user will use the app via a web or mobile browser
-* (SR-2) Database service that holds user information (mySQL and/or noSQL)
+* (SR-2) Database service that holds user information (mySQL)
 
 
 # User Profiles (Role)
