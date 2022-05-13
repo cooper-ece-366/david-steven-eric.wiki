@@ -5,34 +5,24 @@
 ![image](https://user-images.githubusercontent.com/35153739/167948637-0c2ecddb-8ff9-497e-9a8b-5f8a2b350bda.png)
 ![image](https://user-images.githubusercontent.com/35153739/167948759-981ae0ef-2a54-44c0-a343-94ed08964e0f.png)
 
-
-
 _in no particular order_
 
-* (UR-1) The user can view all the cars available from a “View all models” page
-* (UR-2) The user can sign into their account, or register if they do not have an account
-* (UR-3) The user will be able to save vehicles they are interested in
-* (UR-4) The user will be able to view specific information regarding each car in the dealer’s lot that is available (advanced safety features, miles driven, vehicle history reports, etc)
-* (UR-5) The user will be able to send the dealer a message regarding a specific car
-* (UR-6) The user will be able to view all messages from the dealer to them
-* (UR-7) The user will be able to filter for specific cars (price range, color, brand, new/used)
-* (UR-8) The user will be able to modify user information from an accounts page
-* (UR-9) The dealer will scan/enter a VIN number into the application which will auto-fill information about the vehicle. 
-* (UR-10) The dealer can change and add information about the vehicles in the database.
-* (UR-10) The application will calculate the net profit of a certain vehicle.
-* (UR-11) The application will calculate the amount of time a vehicle has been sitting in inventory. 
-* (UR-12) Employees of the dealer can sign into their account, or register a new employee if they do not have an account. 
-* (UR-13) The dealer can create custom lists of vehicles based on their recommendations and supply
-* (UR-14) The application will recommend similar vehicles based on a user’s browsing history.
-
+* (UR-1) The user (employees of dealership) can sign into their account, or register if they do not have an account
+* (UR-2) The dealer will enter a VIN number into the application which will auto-fill information about the vehicle. 
+* (UR-3) The user can view all the cars available from * (UR-2) The user can sign into their account, or register if they do not have an account
+a “Browse models” page
+* (UR-4) The user can sign into their account, or register if they do not have an account
+* (UR-5) The user will be able to view specific information regarding each car in the dealer’s lot that is available (advanced safety features, miles driven, engine specifications, etc)
+* (UR-6) The user will be able to filter for specific cars by feature (safety feature, body type, energy source)
+* (UR-7) The user will be able to sort vehicles by criteria (sale price, mileage, profit)
+* (UR-8) The application will calculate the net profit of a certain vehicle.
+* (UR-9) The application will calculate the amount of time a vehicle has been sitting in inventory. 
 
 ## System Requirements
 * (SR-1) The user will use the app via a web or mobile browser
 * (SR-2) Database service that holds user information (mySQL)
 
-
 # User Profiles (Role)
-* The consumer (general public)
 * Employees of the car dealer
 
 # Functional Requirements
