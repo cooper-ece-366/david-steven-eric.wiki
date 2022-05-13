@@ -2,8 +2,7 @@
 # Business Outcomes
 ## User Requirements
 ### Overall Architecture 
-![image](https://user-images.githubusercontent.com/35153739/167948637-0c2ecddb-8ff9-497e-9a8b-5f8a2b350bda.png)
-![image](https://user-images.githubusercontent.com/35153739/167948759-981ae0ef-2a54-44c0-a343-94ed08964e0f.png)
+![image](https://user-images.githubusercontent.com/35153739/168402500-b7281cba-1295-4f7a-967d-63b29f5f3cf6.png)
 
 _in no particular order_
 
