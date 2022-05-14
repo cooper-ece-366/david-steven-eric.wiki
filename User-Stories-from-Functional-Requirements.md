@@ -157,3 +157,8 @@ As a general user, I want confirmation that a vehicle has been added when the su
 ![image](https://user-images.githubusercontent.com/35153739/168411912-a9f9c500-e37c-4462-aa84-d265adef2a18.png)
 
 ### Status: Completed
+
+## US-20
+### Assigned: Steven
+As an engineer, I want to ensure that the backend source code is working properly and is fit for production. To that end, I will write Java unit tests for the Java classes pertaining to Vehicle and VehicleAPI to ensure that the core fundamental of the backend is functioning properly. 
+### Status: Completed
