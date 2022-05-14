@@ -124,16 +124,16 @@ As a general user, I want to be able to sort through the vehicles in inventory t
 - make/model name
 
 **API calls:**
-* http://localhost:8080//vehicles/sort/sale/{asc/desc}
-* http://localhost:8080//vehicles/sort/dealer/{asc/desc}
-* http://localhost:8080//vehicles/sort/profit/{asc/desc}
-* http://localhost:8080//vehicles/sort/date/{asc/desc}
-* http://localhost:8080//vehicles/sort/year/{asc/desc}
-* http://localhost:8080//vehicles/sort/enginepower/{asc/desc}
-* http://localhost:8080//vehicles/sort/horsepower/{asc/desc}
-* http://localhost:8080//vehicles/sort/displacementCC/{asc/desc}
-* http://localhost:8080//vehicles/sort/make/{asc/desc}
-* http://localhost:8080//vehicles/sort/model/{asc/desc}
+* http://localhost:8080/vehicles/sort/sale/{asc/desc}
+* http://localhost:8080/vehicles/sort/dealer/{asc/desc}
+* http://localhost:8080/vehicles/sort/profit/{asc/desc}
+* http://localhost:8080/vehicles/sort/date/{asc/desc}
+* http://localhost:8080/vehicles/sort/year/{asc/desc}
+* http://localhost:8080/vehicles/sort/enginepower/{asc/desc}
+* http://localhost:8080/vehicles/sort/horsepower/{asc/desc}
+* http://localhost:8080/vehicles/sort/displacementCC/{asc/desc}
+* http://localhost:8080/vehicles/sort/make/{asc/desc}
+* http://localhost:8080/vehicles/sort/model/{asc/desc}
 
 ![image](https://user-images.githubusercontent.com/35153739/168411896-cf03fd2c-cde0-4a34-8b31-d2baad46f200.png)
 
