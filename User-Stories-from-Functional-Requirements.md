@@ -30,7 +30,7 @@ As a general user, I to quickly understand all the vehicles in the inventory. I 
 ## US-12
 ### Assigned: Eric
 As a general user, I want to be able to remove vehicles from inventory as well as change the status of a vehicle in inventory. I will create a new attribute for a Vehicle object called 'Status' to allow the user to mark if the vehicle is for sale, sold, or in transit. I will also implement a tool to delete vehicle from the database with a VIN number OR do a batch delete if a vehicle is marked as sold. I will be using JPA to make API calls to remove vehicles. 
-### Status: Remove single vehicle done. Working on batch remove and status. 
+### Status: Completed. 
 
 ## US-13
 ### Assigned: David
