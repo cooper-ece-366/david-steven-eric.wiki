@@ -45,19 +45,14 @@ _in no particular order_
 * (FR-4) General: Because the solution is targeted toward small car dealers (expected less than 1000 vehicles in inventory),  filtering is done by the React component (front-end) level to avoid multiple API calls and query finds. Also, it was decided that all the vehicles are presented on one page as opposed to using pagination so that the user can easily filter and sort through all the vehicles without going through multiple pages. 
 
 # Use Cases
-* (UC-1): From FR-2, the user will go to the address https://CooperCars.com, choose sign-up to create their account and register.
-** Assumption(s): The domain name is selected, owned, and configured for this app's use.
-** Link to definition page
-* (UC-2): From FR-1, the user will be presented with available vehicles at the dealer, particularly those that may fit their needs.
-* (UC-3): From FR-3, the user will be able to maintain a list of vehicles they are interested in
-* (UC-4): From FR-5 to FR-7, the user can access a chat to inquire about specific vehicles and chat with the dealer
-* (UC-5): From FR-8, the user is able to narrow their browsing results by choosing one or more filters to apply
-* (UC-6): From FR-9, the user will be able to edit their personal profile information
-* (UC-7): From FR-10 and FR-14, the employees can enter in a vehicle’s info or get it automatically through a VIN number to add the vehicle to the inventory.
-* (UC-8): From FR-11, the employees will be presented with the profit the dealer will gain for each vehicle.
-* (UC-9): From FR-12, the employees will be presented with the date the vehicle was added to the inventory.
-* (UC-10): From FR-13, the employee accounts can register new employees of the dealer.
-* (UC-11): From FR-4, the user or employee will be able view all available information about a particular vehicle (accident history, recall history, etc.)
+* (UC-1): From FR-1, the user will go to the address http://localhost:3000/, choose sign-up to create their account and register.
+* (UC-2): From FR-2, the employees can enter a VIN number which pulls down information from online sources to add the vehicle to the inventory.
+* (UC-3): From FR-3, a card on the 'Browse Vehicle' page presents an overview of the vehicle's information in an easy-to-digest manner.
+* (UC-4): From FR-4, each card links to its own landing page with more information. 
+* (UC-5): From FR-5, the user is able to narrow their browsing results by choosing one or more filters to apply.
+* (UC-6): From FR-6, the user will be able to sort the vehicles by certain parameters. 
+* (UC-7): From FR-7, the employees will be presented with the profit the dealer will gain for each vehicle.
+* (UC-8): From FR-8, the employees will be presented with the date the vehicle was added to the inventory.
 
 # User Stories <AGILE BACKLOG> <be>
 ## TODO: rewrite all of these to align with user stories from board.
