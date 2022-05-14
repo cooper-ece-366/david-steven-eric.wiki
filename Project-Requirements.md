@@ -29,25 +29,21 @@ _in no particular order_
 
 # Functional Requirements
 * (FR-1) Requirement from (UR-1): The user (employee of car dealer) will sign in or create an account to access the application. 
-* (FR-1) Requirement from (UR-2): User can manually enter a VIN number and sales information or upload a CSV with that information and the service will conduct API calls to gather information about the vehicle and store it in a database. 
-* (FR-2) Requirement from (UR-3): All the vehicles from the database will be presented in a 'Browse Vehicles' page as a card for easy readability and to quickly understand all the vehicles available on one page. 
-* (FR-3) Requirement from (UR-4): Page for specific car should have a “like / follow” feature
-** Assumption: User is logged in
-* (FR-4) Requirement from (UR-4): API calls to Vehicle model
-* (FR-5) Requirement from (UR-5): A button on a vehicle page to send a message
-* (FR-6) Requirement from (UR-5): The message should automatically note which vehicle the user is querying for (e.g. a small note on the top of the message box) 
-* (FR-7) Requirement from (UR-6): A button located on a base template for all pages (e.g. a navbar that appears on every page) for message notifications
-* (FR-8) Requirement from (UR-7): The user can specify which filter they would like to apply
-** Assumption: Default is by some metric (date posted) 
-* (FR-9) Requirement from (UR-8): The user can access a settings page for their account
-* (FR-10) Requirement from (UR-9): Employee accounts can access a "add vehicle" button which brings up a page with text boxes to enter in vehicle info. Can also enter in VIN and application will auto fill info.
-* (FR-11) Requirement from (UR-10): Vehicle pages viewed by employee account have a line displaying profit from selling vehicle
-* (FR-12) Requirement from (UR-11): Vehicle page contains a short text line showing the date vehicle was obtained by dealer
-* (FR-13) Requirement from (UR-12): Landing page to register new employee account
-* (FR-14) Requirement from (UR-13): Button for employee account that brings up list to which vehicles can be added
+* (FR-2) Requirement from (UR-2): User can manually enter a VIN number and sales information or upload a CSV with that information and the service will conduct API calls to gather information about the vehicle and store it in a database. 
+* (FR-3) Requirement from (UR-3): All the vehicles from the database will be presented in a 'Browse Vehicles' page as a card for easy readability and to quickly understand all the vehicles available on one page. 
+* (FR-4) Requirement from (UR-4): Each 'card' representing a vehicle on the 'Browse Vehicles' page will link to a dynamically routed landing page that shows in a table all the information about that vehicle including specifications, features, and sales information. 
+* (FR-5) Requirement from (UR-5): On the 'Browse Vehicles' page, dropdowns on the top of the page allow the user to filter by vehicle specs (type, body, make, fuel type, electrification level, drive type, country manufacturers, year), and filter by safety features (adaptive cruise control, rear parking camera, and many more)
+* (FR-6) Requirement from (UR-6): On the 'Browse Vehicles' page, dropdowns on the top of the page allow the user to choose what parameters to sort by (price, date added, profit, mileage, and more). 
+* (FR-7) Requirement from (UR-7): Under each 'card' representing a vehicle in inventory as well as its dynamically routed landing page, a field automatically presents the profit of the vehicle (sale-dealer price).
+* (FR-8) Requirement from (UR-8): Under each 'card' representing a vehicle in inventory as well as its dynamically routed landing page, a field presents when a vehicle was updated in inventory as well as a sorting option by updated date. 
 
 
 # Non-Functional Requirements
+* (FR-1) Requirement from (UR-1): API endpoints are secured to prevent man-in-the-middle attacks if a user is not logged in.
+* (FR-2) General: Material UI is used throughout the front-end for a seamless, easy-to-use, and easy-to-navigate interface. 
+* (FR-3) General: A search bar in the 'Browse Vehicles' page allows the user to search for a car by make or model, even after selecting filtering or sorting criteria. 
+* (FR-4) General: Because the solution is targeted toward small car dealers (expected less than 1000 vehicles in inventory),  filtering is done by the React component (front-end) level to avoid multiple API calls and query finds. Also, it was decided that all the vehicles are presented on one page as opposed to using pagination so that the user can easily filter and sort through all the vehicles without going through multiple pages. 
+
 # Use Cases
 * (UC-1): From FR-2, the user will go to the address https://CooperCars.com, choose sign-up to create their account and register.
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.
