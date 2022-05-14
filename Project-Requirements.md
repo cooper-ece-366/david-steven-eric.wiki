@@ -71,5 +71,5 @@ _in no particular order_
 * ([US-17](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-17)): Secure API endpoints.
 * ([US-18](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-18)): Confirmation when vehicle is removed.
 * ([US-19](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-19)): Confirmation when vehicle is added.
-
+* ([US-20](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-20)): Unit testing for backend.
 
