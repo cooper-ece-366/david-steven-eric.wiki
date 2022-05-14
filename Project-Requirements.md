@@ -57,7 +57,7 @@ _in no particular order_
 # User Stories <AGILE BACKLOG> <be>
 ### Each User Story is broken down on an expanded Wiki page, follow the hyperlink!
 #### US numbers are a bit out of order since they follow Github branches. 
-#### Some Github branches include a README for that User Story... provide more detail on scope and architecture. 
+#### Some Github branches include a README for that User Story... refer to those for more details on specific progress, scope, and architecture. 
 * ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-1)): Create Proof-of-Concept Java back-end application.
 * ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Navigation bar and page routing.
 * ([US-6](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-6)): Set up Amazon RDS database for concurrent testing.
