@@ -20,6 +20,11 @@ a “Browse models” page
 ## System Requirements
 * (SR-1) The user will use the app via a web or mobile browser
 * (SR-2) Database service that holds user information (mySQL)
+* (SR-3) Information about a vehicle from its VIN number are obtained through automated API calls
+* (SR-4) Have API endpoint for adding, removing vehicles, as well as sorting. 
+* (SR-5) Have API endpoint for sorting by parameters.
+* (SR-6) Mechanism to allow user to upload a CSV file with vehicle VIN and pertaining information. 
+* (SR-6) Exposed functions for API i/f interface
 
 # User Profiles (Role)
 * Employees of the car dealer
