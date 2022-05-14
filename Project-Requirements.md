@@ -55,18 +55,20 @@ _in no particular order_
 * (UC-8): From FR-8, the employees will be presented with the date the vehicle was added to the inventory.
 
 # User Stories <AGILE BACKLOG> <be>
-## TODO: rewrite all of these to align with user stories from board.
-* ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)): Create Proof-of-Concept Java back-end application.
-* ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Create navigation bar to switch through different tabs.
-<br><br>---------------below: these are OLD!!!!! redo this--------------------
-* (US-?): From UC-7, implement a CSV source or an API for vehicle specification information.
-* (US-?): From UC-11, scrap information on vehicle history from online sources.
-* (US-?): From UC-2, develop an algorithm that provides a vehicle recommendation to the user based on previous browsing history.
-* (US-?): From UC-5, build a filtering tool by vehicle features.
-* (US-?): From UC-6, implement dashboard GUI, css packages.
-* (US-?): From UC-3, implement a database that stores vehicles and info pertaining to each one
-* (US-?): From UC-4, implement a chat system between customer and employee accounts.
-* (US-?): From UC-8, add a “profit” data field to the vehicle model
-* (US-?): From UC-9, add a “date added” data field to the vehicle model
+### Each User Story is broken down on an expanded Wiki page, follow the hyperlink!
+### US numbers are a bit out of order since they follow Github branches. 
+* ([US-1](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-1)): Create Proof-of-Concept Java back-end application.
+* ([US-2](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-2)): Navigation bar and page routing.
+* ([US-6](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-6)): Set up Amazon RDS database for concurrent testing.
+* ([US-10a,b](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-10a)): Connect Java Proof-Of-Concept to React front-end, implement Browse Vehicle page. 
+* ([US-12](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-12)): Remove vehicles, add status tag to vehicle object. 
+* ([US-13](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-13)): Add/remove vehicle by VIN. 
+* ([US-14](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-14)): Dynamic routing for individual landing page. 
+* ([US-15](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-15)): Sign up and login.
+* ([US-16a](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-16a)): Filteirng by features.
+* ([US-16b](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-16b)): Sorting by parameters. 
+* ([US-17](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-17)): Secure API endpoints.
+* ([US-18](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-18)): Confirmation when vehicle is removed.
+* ([US-19](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements#us-19)): Confirmation when vehicle is added.
 
-Convert each User Story above [here](https://github.com/cooper-ece-366/david-steven-eric/wiki/User-Stories-from-Functional-Requirements)
+
