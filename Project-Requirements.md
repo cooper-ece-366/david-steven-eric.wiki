@@ -8,14 +8,12 @@ _in no particular order_
 
 * (UR-1) The user (employees of dealership) can sign into their account, or register if they do not have an account
 * (UR-2) The dealer will enter a VIN number into the application which will auto-fill information about the vehicle. 
-* (UR-3) The user can view all the cars available from * (UR-2) The user can sign into their account, or register if they do not have an account
-a “Browse models” page
-* (UR-4) The user can sign into their account, or register if they do not have an account
-* (UR-5) The user will be able to view specific information regarding each car in the dealer’s lot that is available (advanced safety features, miles driven, engine specifications, etc)
-* (UR-6) The user will be able to filter for specific cars by feature (safety feature, body type, energy source)
-* (UR-7) The user will be able to sort vehicles by criteria (sale price, mileage, profit)
-* (UR-8) The application will calculate the net profit of a certain vehicle.
-* (UR-9) The application will calculate the amount of time a vehicle has been sitting in inventory. 
+* (UR-3) The user can view all the cars available from a “Browse models” page
+* (UR-4) The user will be able to view specific information regarding each car in the dealer’s lot that is available (advanced safety features, miles driven, engine specifications, etc)
+* (UR-5) The user will be able to filter for specific cars by feature (safety feature, body type, energy source)
+* (UR-6) The user will be able to sort vehicles by criteria (sale price, mileage, profit)
+* (UR-7) The application will calculate the net profit of a certain vehicle.
+* (UR-8) The application will calculate the amount of time a vehicle has been sitting in inventory. 
 
 ## System Requirements
 * (SR-1) The user will use the app via a web or mobile browser
@@ -30,9 +28,10 @@ a “Browse models” page
 * Employees of the car dealer
 
 # Functional Requirements
-* (FR-1) Requirement from (UR-1): All cars that are available in that specific store should be listed 
-* (FR-2) Requirement from (UR-2): Landing page for users to sign in or register
-* (FR-3) Requirement from (UR-3): Page for specific car should have a “like / follow” feature
+* (FR-1) Requirement from (UR-1): The user (employee of car dealer) will sign in or create an account to access the application. 
+* (FR-1) Requirement from (UR-2): User can manually enter a VIN number and sales information or upload a CSV with that information and the service will conduct API calls to gather information about the vehicle and store it in a database. 
+* (FR-2) Requirement from (UR-3): All the vehicles from the database will be presented in a 'Browse Vehicles' page as a card for easy readability and to quickly understand all the vehicles available on one page. 
+* (FR-3) Requirement from (UR-4): Page for specific car should have a “like / follow” feature
 ** Assumption: User is logged in
 * (FR-4) Requirement from (UR-4): API calls to Vehicle model
 * (FR-5) Requirement from (UR-5): A button on a vehicle page to send a message
