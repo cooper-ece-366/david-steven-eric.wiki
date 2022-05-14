@@ -148,6 +148,9 @@ As a general user, I want to secure the current API endpoints by implementing th
 ## US-18 
 ### Assigned: Steven
 As a general user, I want confirmation that a vehicle has been removed when the submit button is clicked. I will use React Alerts to prompt a message to the webpage when this occurs. 
+
+![image](https://user-images.githubusercontent.com/35153739/168413190-ab9c8b20-3e37-4f41-81e7-5e8660c87f84.png)
+
 ### Status: Completed
 
 ## US-19 
