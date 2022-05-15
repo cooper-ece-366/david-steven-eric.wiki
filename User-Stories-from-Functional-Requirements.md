@@ -26,6 +26,17 @@ As a general user, I want to connect the proof-of-concept Java application to th
 
 ![image](https://user-images.githubusercontent.com/35153739/168411688-3125366e-5674-4279-a6d0-f115d3e3c5ec.png)
 
+- **VehicleAPI** class takes the VIN, status, dealer/sale price, and mileage from the front-end. 
+- Using the **VIN**, **VehicleAPI** calls **NHTSA's** VIN decoder tool, which returns a .csv file (below is an example for given VIN)
+  ![example_nhtsa](https://user-images.githubusercontent.com/35153739/168455144-22a74b84-54d7-43a7-bc09-8fb263b90d2c.png)
+- **VehicleAPI** parses the csv file:
+  1) Checks that there is **no error code** returned.
+  2) Creates an **array** with the **features (ie: "Element" column)** of interest.
+  3) Matches **elements of that array** with **each row of "Element"**, then **parses the value** into another array.
+  4) Creates a **Vehicle** class with those attributes from the aforementioned array.
+- **Vehicle** class created from **VehicleAPI** class contains VIN, status, dealer/sale price, and mileage, which were parameters for VehicleAPI, and also has attributes of features and specifications pulled from **NHTSA's VIN decoder tool** from the VehicleAPI class.
+
+
 ### Status: Completed
 
 
