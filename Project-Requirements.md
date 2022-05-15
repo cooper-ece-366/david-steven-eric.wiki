@@ -2,7 +2,7 @@
 # Business Outcomes
 ## User Requirements
 ### Overall Architecture 
-![image](https://user-images.githubusercontent.com/35153739/168402500-b7281cba-1295-4f7a-967d-63b29f5f3cf6.png)
+![image](https://user-images.githubusercontent.com/35153739/168455007-afcf044a-4204-41f4-b2b3-a23c98a03c5e.png)
 ### UML of Vehicle and VehicleAPI class
 ![image](https://user-images.githubusercontent.com/35153739/168444131-ec60f9e8-7aca-454e-b92e-201ab70ddf31.png)
 
